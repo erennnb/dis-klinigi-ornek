@@ -5,8 +5,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231c6a78'/%3E%3Cpath d='M10 7c-3 0-4 3-3.500 6 .4 3 1.500 4 2 7 .4 3 1 5 2.300 5 1.700 0 1.200-6 5.200-6s3.500 6 5.200 6c1.300 0 1.900-2 2.300-5 .5-3 1.600-4 2-7C26 10 25 7 22 7c-2.500 0-3.500 1.200-6 1.200S12.500 7 10 7z' fill='%23fff'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&display=swap">
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:500 800;font-display:swap;src:url(kutuphane/yazi/bricolage-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Bricolage Grotesque';font-weight:500 800;font-display:swap;src:url(kutuphane/yazi/bricolage-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;overflow-x:clip;color:var(--ink);background:var(--zemin)}
@@ -225,6 +227,6 @@ tuval.onpointercancel=()=>surer=false;
 tuval.addEventListener('webglcontextlost',v=>{v.preventDefault();tuval.remove();kutu.classList.remove('ucd');sema()});
 new ResizeObserver(boy).observe(kutu);new IntersectionObserver(g=>{gor=g[0].isIntersecting;if(gor)iste()}).observe(kutu);
 boy();kutu.classList.add('ucd');tuval.classList.add('hazir')};
-import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js').then(kur).catch(h=>{console.warn('3D model açılamadı, iki boyutlu şema gösteriliyor.',h);$('#sahne canvas')?.remove();sema()});
+new Promise((tamam,hata)=>{const s=document.createElement('script');s.src='kutuphane/three.js';s.onload=()=>tamam(THREE);s.onerror=()=>hata(Error('three.js yüklenemedi'));document.head.append(s)}).then(kur).catch(h=>{console.warn('3D model açılamadı, iki boyutlu şema gösteriliyor.',h);$('#sahne canvas')?.remove();sema()});
 }
 </script></body></html>
