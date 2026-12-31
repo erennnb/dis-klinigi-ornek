@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Örnek diş kliniği sitesi – Afiş</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231c6a78'/%3E%3Cpath d='M10 7c-3 0-4 3-3.5 6 .4 3 1.5 4 2 7 .4 3 1 5 2.3 5 1.7 0 1.2-6 5.2-6s3.5 6 5.2 6c1.3 0 1.9-2 2.3-5 .5-3 1.6-4 2-7C26 10 25 7 22 7c-2.5 0-3.5 1.2-6 1.200S12.5 7 10 7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;color:var(--ink);background:var(--zemin)}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}a{color:inherit}img,svg{display:block}
+.in{max-width:1240px;margin:auto}
+.demo{background:var(--koyu);color:#fff;font-size:13.5px;line-height:1.5;padding:7px 16px;display:flex;flex-wrap:wrap;gap:2px 18px;justify-content:center;text-align:center}.demo a{display:inline-block;padding:3px 7px;border-radius:7px}.demo a[aria-current]{background:#fff;color:#14242c;text-decoration:none;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border:0;border-radius:var(--br,16px);background:var(--ana);color:var(--ana-ust,#fff);font-family:inherit;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .2s,filter .2s}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid var(--odak,var(--ana));outline-offset:3px}
+header{position:sticky;top:0;z-index:6}header .in{display:flex;align-items:center;gap:26px;min-height:68px}header b{margin-right:auto;font-size:19px}header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:600;font-size:15.5px;padding:11px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}header .btn{min-height:44px;padding:8px 20px}
+@media(max-width:860px){header nav{display:none}}
+.acik{display:flex;gap:10px;align-items:center;font-weight:700}.acik::before{content:"";width:11px;height:11px;border-radius:50%;background:#a9b2b8;flex:none}.acik.on::before{background:#35b57c}
+#sahne{position:relative;display:grid;place-items:center}#sahne canvas{position:absolute;inset:0;width:100%!important;height:100%!important;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .6s}#sahne canvas.hazir{opacity:1}#sahne canvas:active{cursor:grabbing}
+#cene{display:none;height:100%;width:100%}.iki #cene{display:block}.iki #yuk,.iki #agiz,.ucd #yuk{display:none}#agiz{z-index:1;min-height:44px;padding:8px 18px;font-size:14.5px}
+.t{cursor:pointer}.t .d{fill:#fffdf9}.t .g{fill:#d9cdc8}.t .f{fill:none;stroke:#cdbfb8;stroke-width:2.6;stroke-linecap:round}.t.on .d{fill:var(--ana)}
+.bilgi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center}.bilgi h2{font-size:20px;line-height:1.2}.bilgi .yas{font-size:15px;font-weight:700;color:var(--vurgu,var(--ana))}.bilgi .ac{grid-column:1/-1;margin-top:8px;font-size:15.5px;line-height:1.5;min-height:3em}
+.tus{display:flex;gap:8px;grid-row:span 2}.tus button{width:46px;height:46px;border:0;border-radius:var(--br,14px);background:var(--ton);color:inherit;display:grid;place-items:center;cursor:pointer}.tus svg{width:20px;height:20px}
+#sl li{display:flex;justify-content:space-between;gap:16px;padding:8px 12px;border-radius:10px;font-variant-numeric:tabular-nums}
+address{font-style:normal}.son a{white-space:nowrap}
+.alt-bar{display:none}@media(max-width:760px){.alt-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:sticky;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bar,#fff);box-shadow:0 -6px 22px #0002}.bilgi .ac{min-height:4.5em}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+:root{--ink:#15120f;--koyu:#15120f;--zemin:#f4efe4;--ana:#1d3fd0;--k:#ee4030;--s:#fac51c;--m:#1d3fd0;--ton:#15120f14;--br:0;--y:max(3vw,14px)}
+body{font:500 17px/1.5 Archivo,system-ui,sans-serif}h1,h2,h3,.n{font-weight:900;font-stretch:70%;letter-spacing:-.02em;word-spacing:.09em;line-height:.86}h2{font-size:clamp(60px,10.5vw,176px)}
+header{background:var(--zemin);padding-inline:var(--y);border-bottom:4px solid var(--ink)}header b{font-weight:900;font-stretch:75%;font-size:23px;letter-spacing:-.02em}.btn{font-weight:800}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);border-bottom:4px solid var(--ink)}
+.l{padding:clamp(16px,2.4vw,40px) var(--y);display:flex;flex-direction:column;justify-content:space-between;gap:30px}.l h1{font-size:clamp(84px,11.6vw,215px);line-height:.79;font-stretch:62%;margin-left:-.04em;text-wrap:wrap}.l .a{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}.l .a>p{max-width:36ch;font-size:18px}.l .acik{grid-column:1/-1}
+.r{background:var(--s);position:relative;display:flex;flex-direction:column;border-left:4px solid var(--ink);overflow:clip}.r::before{content:"";position:absolute;width:118%;aspect-ratio:1;border-radius:50%;background:var(--k);left:14%;top:-22%}.r::after{content:"";position:absolute;width:44%;aspect-ratio:1;background:var(--m);left:0;bottom:0;clip-path:polygon(0 0,100% 100%,0 100%)}.r #sahne{flex:1;min-height:clamp(330px,52vh,560px);z-index:1}#agiz{position:absolute;right:14px;top:14px;background:var(--zemin);color:var(--ink)}
+.bilgi{z-index:1;position:relative;background:var(--zemin);border-top:4px solid var(--ink);padding:18px 22px}.bilgi h2{font-size:36px;line-height:.95}.tus button{background:var(--ink);color:#fff}
+#tedaviler>h2,.b{padding:clamp(40px,6vw,90px) var(--y) clamp(18px,2.4vw,34px)}
+#tl{display:grid;grid-template-columns:repeat(4,1fr);border-top:4px solid var(--ink)}#tl li{border:solid var(--ink);border-width:0 4px 4px 0;display:flex;flex-direction:column;background:var(--z);color:var(--t)}#tl li:nth-child(4n){border-right:0}#tl svg{width:100%;aspect-ratio:1;transition:transform .35s cubic-bezier(.3,.8,.2,1)}#tl li:hover svg{transform:translateY(-8px)}#tl div{padding:0 20px 24px;margin-top:auto}#tl h3{font-size:clamp(34px,3.6vw,58px)}#tl p{margin-top:10px;font-size:16px;line-height:1.45}
+#zl{display:grid;grid-template-columns:repeat(3,1fr);border-block:4px solid var(--ink)}#zl li{padding:0 var(--y) 34px;position:relative;overflow:clip}#zl li+li{border-left:4px solid var(--ink)}#zl b{font-size:clamp(220px,30vw,500px);line-height:.78;font-stretch:62%;font-weight:900;display:block;margin:-.02em 0 .1em -.03em;letter-spacing:-.05em}#zl li:nth-child(1) b{color:var(--k)}#zl li:nth-child(2) b{color:var(--m)}#zl li:nth-child(3) b{color:var(--s)}#zl h3{font-size:42px;margin-bottom:10px}
+#hl{display:grid;grid-template-columns:1fr 1fr;border-top:4px solid var(--ink)}.h{display:grid;grid-template-columns:1fr 1fr;align-items:end;border-bottom:4px solid var(--ink)}.h:nth-child(even){border-left:4px solid var(--ink)}.h svg{width:100%}.h>div{padding:24px}.h h3{font-size:clamp(32px,3.6vw,56px);margin-bottom:12px}
+#acil{background:var(--ink);color:#fff}#acil h2{color:var(--s)}#al{display:grid;grid-template-columns:1fr 1fr;gap:34px clamp(24px,5vw,80px);padding:10px var(--y) 40px}#al h3{font-size:clamp(34px,3.8vw,60px);margin-bottom:12px}#al p{font-size:18px}.son{background:var(--k);color:#fff;color:var(--ink);font-weight:800;font-size:clamp(20px,2.2vw,32px);line-height:1.2;padding:26px var(--y);max-width:none}
+#iletisim{background:var(--m);color:#fff}.n{display:block;font-size:15.4vw;font-stretch:80%;line-height:.8;white-space:nowrap;text-decoration:none;padding:clamp(30px,5vw,70px) var(--y) 0;letter-spacing:-.045em}#ig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);padding:clamp(28px,4vw,60px) var(--y) clamp(40px,6vw,90px)}#ig h3{font-size:44px;margin-bottom:16px}#ig .cta{margin-top:22px}#ig .btn{background:var(--s);color:var(--ink)}#ig .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 3px #fff}#sl li{border-radius:0;border-top:3px solid #ffffff;padding:10px 12px}#sl li.b{background:var(--s);color:var(--ink);font-weight:800}
+footer{padding:28px var(--y);font-size:15px;display:grid}footer .in{display:grid;gap:6px;margin:0;max-width:none}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.r{border-left:0;border-top:4px solid var(--ink)}.l h1{font-size:25.5vw}.l .a{grid-template-columns:minmax(0,1fr);gap:18px}.l .cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.l .btn{padding:10px 6px}#tl{grid-template-columns:1fr 1fr}#tl li:nth-child(2n){border-right:0}#zl,#hl,#al,#ig{grid-template-columns:minmax(0,1fr)}#zl li+li,.h:nth-child(even){border-left:0}#zl li+li{border-top:4px solid var(--ink);padding-top:6px}#zl li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:0 14px;align-items:center;padding-block:14px}#zl b{font-size:200px;grid-row:span 2}#zl h3{align-self:end;font-size:36px}#zl p{align-self:start}}
+@media(max-width:560px){#tl{grid-template-columns:minmax(0,1fr)}#tl li{border-right:0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);align-items:center}#tl div{padding:16px 16px 16px 6px;margin:0}#tl h3{font-size:34px}#tl p{font-size:15px}}
+</style></head><body>
+<div class="demo"><span>Örnek tasarım. Klinik adı, hekimler ve iletişim bilgileri temsilidir.</span><span><a href="index.html">Ekstralar</a> <a href="proje.html">Proje</a> <a href="kasaba.html">Kasaba</a> <a href="cam.html">Cam</a> <a href="afis.html" aria-current=page>Afiş</a> <a href="aksaray.html">Aksaray</a></span></div><header><div class="in"><b data-k="ad"></b><nav aria-label="Bölümler"><a href="#tedaviler">Tedaviler</a><a href="#hekimler">Hekimler</a><a href="#acil">Acil durum</a><a href="#iletisim">İletişim</a></nav><a class="btn" data-tel>Ara</a></div></header>
+<main><section class="hero"><div class="l"><h1 data-k="slogan"></h1><div class="a"><p>Muayene, dolgu, kanal tedavisi, protez ve çocuk diş sağlığı için telefonla veya WhatsApp’tan randevu alabilirsiniz.</p><div class="cta"><a class="btn" data-tel><span data-k="telefon"></span></a><a class="btn alt" data-wa>WhatsApp’tan yaz</a></div><p class="acik" id="acik"></p></div></div><div class="r"><div id="sahne"><span id="yuk">Ağız modeli yükleniyor…</span><button class="btn" id="agiz" type="button">Ağzı kapat</button><svg id="cene" viewBox="0 0 600 470" role="group" aria-label="Üst çene diş şeması"></svg></div><div class="bilgi"><h2 id="ba" aria-live="polite"></h2><div class="tus"><button type="button" id="once" aria-label="Önceki diş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="sonra" aria-label="Sonraki diş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div><p class="yas" id="by"></p><p class="ac" id="bc"></p><small id="ipucu" style="grid-column:1/-1">Bir dişe dokunun. Döndürmek için yana sürükleyin.</small></div></div></section>
+<section id="tedaviler"><h2>Tedaviler</h2><ul id="tl"></ul></section>
+<section><h2 class="b">İlk ziyaretiniz nasıl geçer?</h2><ol id="zl"></ol></section>
+<section id="hekimler"><h2 class="b">Hekimlerimiz</h2><div id="hl"></div></section>
+<section id="acil"><h2 class="b">Kliniğe gelene kadar ne yapmalı?</h2><div id="al"></div><p class="son">Yüzdeki şişlikle birlikte nefes almakta veya yutkunmakta zorlanıyorsanız beklemeden <a href="tel:112">112’yi arayın</a>.</p></section>
+<section id="iletisim"><a class="n" data-tel data-k="telefon"></a><div id="ig"><address><h3>Bize ulaşın</h3><span data-k="adres"></span><span class="cta"><a class="btn" data-wa>WhatsApp’tan yaz</a><a class="btn alt" data-map>Haritada aç</a></span></address><div><h3>Çalışma saatleri</h3><ul id="sl"></ul></div></div></section></main>
+<footer><div class="in"><b data-k="ad"></b><p>Bu sitedeki bilgiler bilgilendirme amaçlıdır, muayenenin yerini tutmaz.</p><p>Son güncelleme: <span data-k="guncelleme"></span>. Site editörü: <span data-k="editor"></span></p></div></footer><div class="alt-bar"><a class="btn" data-tel>Ara</a><a class="btn alt" data-wa>WhatsApp</a></div>
+<script>
+/* ====== KLİNİK BİLGİLERİ: yeni müşteri için yalnızca burayı değiştir ====== */
+const K={
+  ad:'Örnek Diş Kliniği',
+  renk:'#1d3fd0',                   // düğmelerin ve seçili dişin rengi. Zemin ve kutu renkleri yukarıdaki :root içinde
+  slogan:'Aksaray merkezde diş hekiminiz',
+  telefon:'0382 000 00 00',
+  whatsapp:'905000000000',          // başında 90, boşluksuz
+  adres:'Örnek Mahallesi, Örnek Caddesi No: 1, Aksaray Merkez',
+  harita:'Aksaray Merkez',          // Google Haritalar'da aranacak ad
+  editor:'editor@ornekklinik.example',
+  guncelleme:'29 Aralık 2026',
+  saat:{1:['09:00','19:00'],2:['09:00','19:00'],3:['09:00','19:00'],4:['09:00','19:00'],5:['09:00','19:00'],6:['10:00','16:00'],0:null}, // 0 = pazar
+  hekimler:[['Dt. Ad Soyad','Diş hekimi','Mezun olduğu fakülte ve yıl'],['Uzm. Dt. Ad Soyad','Uzmanlık dalı','Uzmanlık aldığı kurum ve yıl']],
+  ziyaret:[
+   ['Randevu alın','Telefonla arayın veya WhatsApp’tan yazın. Şikâyetinizi kısaca söylemeniz yeterli.'],
+   ['Muayene olun','Hekiminiz ağzınızı inceler, gerekirse röntgen ister. Kullandığınız ilaçları ve varsa hastalıklarınızı söyleyin.'],
+   ['Planı birlikte yapın','Seçenekler size anlatılır, sorularınız yanıtlanır. Tedaviye siz onay verdikten sonra başlanır.']],
+  tedaviler:[
+   ['Muayene ve röntgen','Dişler, diş etleri ve çene eklemi incelenir. Gözle görülmeyen çürükler ve kök çevresi için gerekirse röntgen çekilir.'],
+   ['Dolgu','Çürüyen kısım temizlenir, boşluk diş rengine yakın bir malzemeyle doldurulur. Erken fark edilen çürükte dişin daha azı kaybedilir.'],
+   ['Kanal tedavisi','Çürük dişin sinirine ulaştığında kanalların içi temizlenip doldurulur. Amaç, dişi çekmeden ağızda tutmaktır.'],
+   ['Diş taşı temizliği','Fırçayla çıkmayan sertleşmiş birikintiler temizlenir. Diş eti kanaması ve ağız kokusunun sık görülen bir nedeni bu birikintilerdir.'],
+   ['Diş çekimi','Kurtarılamayan veya sorun çıkaran dişler lokal anesteziyle çekilir. Sonrasında nasıl bakım yapılacağı size anlatılır.'],
+   ['İmplant','Eksik dişin yerine çene kemiğine vida biçiminde bir kök yerleştirilir, üzerine diş yapılır. Uygunluk, kemik durumu ve genel sağlığa göre değerlendirilir.'],
+   ['Kaplama ve protez','Çok madde kaybetmiş dişler kaplanır, eksik dişler köprü veya takılıp çıkarılan protezle tamamlanır.'],
+   ['Çocuk diş sağlığı','Süt dişleri, kalıcı dişlerin yerini korur. Çocuğun ilk diş hekimi ziyareti için ağrı beklenmemelidir.']],
+  acil:[
+   ['Kalıcı diş yerinden çıktıysa','Dişi kökünden değil, beyaz kısmından tutun. Kirliyse kısa süre soğuk suyla durulayın, ovmayın. Süt dolu bir kaba koyup hemen gelin. Süt dişini yerine takmaya çalışmayın.'],
+   ['Diş kırıldıysa','Kırık parçayı bulabilirseniz sütün içinde getirin. Ağzınızı ılık suyla çalkalayın, o dişle ısırmayın.'],
+   ['Diş ağrıyorsa','Dişin arasını diş ipiyle nazikçe temizleyin. Ağrıyan yere aspirin veya kolonya koymayın, diş etini yakar.'],
+   ['Çekimden sonra kanıyorsa','Temiz bir gazlı bezi çekim yerine koyup 20 dakika sıkıca ısırın. Tükürmeyin, çalkalamayın. Kanama durmazsa bizi arayın.']]
+};
+/* ====== Buradan aşağısı sitenin çalışması için ====== */
+{
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+document.documentElement.style.setProperty('--ana',K.renk);
+$$('[data-k]').forEach(x=>x.textContent=K[x.dataset.k]);
+$$('[data-tel]').forEach(x=>x.href='tel:+90'+K.telefon.replace(/\D/g,'').replace(/^0/,''));
+$$('[data-wa]').forEach(x=>{x.href='https://wa.me/'+K.whatsapp+'?text='+encodeURIComponent('Merhaba, randevu almak istiyorum.');x.target='_blank';x.rel='noopener'});
+$$('[data-map]').forEach(x=>{x.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(K.harita);x.target='_blank';x.rel='noopener'});
+{
+// geometrik çizimler: K.tedaviler ile aynı sırada [zemin, yazı, çizim]
+const k='#ee4030',y='#fac51c',m='#1d3fd0',i='#15120f',w='#f4efe4',D0='M40 78a30 30 0 0 1 60 0a30 30 0 0 1 60 0v34H40Z',KK='M40 112h52l-26 66ZM108 112h52l-26 66Z';
+const CZ=[[m,'#fff',`<path d="${D0}${KK}" fill="${w}"/><path d="M128 128L182 182" stroke="${y}" stroke-width="20"/><circle cx="104" cy="104" r="44" fill="${k}" stroke="${y}" stroke-width="12"/><path d="M78 96a26 26 0 0 1 26-26" stroke="${w}" stroke-width="9" fill="none"/>`],
+[y,i,`<path d="${D0}${KK}" fill="${w}"/><path d="M40 78a30 30 0 0 1 60 0Z" fill="${k}"/><path d="M100 78a30 30 0 0 1 60 0Z" fill="${m}"/><path d="M70 78h60l-30 34Z" fill="${i}"/>`],
+[k,i,`<path d="${D0}${KK}" fill="${w}"/><circle cx="100" cy="88" r="22" fill="${m}"/><path d="M84 88h-12L64 160M116 88h12L136 160" stroke="${m}" stroke-width="11" fill="none"/>`],
+[w,i,`<path d="M0 130h200v70H0Z" fill="${k}"/><path d="M16 60a25 25 0 0 1 50 0v84H16ZM75 60a25 25 0 0 1 50 0v84H75ZM134 60a25 25 0 0 1 50 0v84h-50Z" fill="#fff" stroke="${i}" stroke-width="5"/><path d="M75 144l12-26 13 26 12-26 13 26ZM134 144l12-26 13 26 12-26 13 26Z" fill="${y}" stroke="${i}" stroke-width="4"/><path d="M196 4L112 92" stroke="${m}" stroke-width="13"/>`],
+[y,i,`<path d="M0 142h52a48 48 0 0 0 96 0h52v58H0Z" fill="${k}"/><g transform="translate(20 -8) scale(.8)"><path d="${D0}${KK}" fill="${w}"/></g><path d="M176 84V28M156 48l20-22 20 22" stroke="${m}" stroke-width="12" fill="none"/>`],
+[k,i,`<path d="M58 66a42 42 0 0 1 84 0v18H58Z" fill="${w}"/><path d="M84 92h32l6 16H78Z" fill="${i}"/><path d="M66 114h68v12H66ZM70 132h60v12H70ZM75 150h50v12H75ZM81 168h38v12H81Z" fill="${y}"/>`],
+[m,'#fff',`<path d="M0 150h200v50H0Z" fill="${k}"/><path d="M78 98h44l8 56H70Z" fill="${y}"/><path d="M48 70a26 26 0 0 1 52 0a26 26 0 0 1 52 0v24H48Z" fill="${w}"/><path d="M0 96a26 26 0 0 1 48 14v44H0ZM200 96a26 26 0 0 0-48 14v44h48Z" fill="${w}"/>`],
+[w,i,`<circle cx="100" cy="100" r="88" fill="${y}"/><g transform="translate(0 6)"><path d="${D0}" fill="#fff"/><path d="M40 112h50l-25 34ZM110 112h50l-25 34Z" fill="#fff"/><circle cx="78" cy="82" r="8" fill="${i}"/><circle cx="122" cy="82" r="8" fill="${i}"/><path d="M80 98a20 20 0 0 0 40 0Z" fill="${k}"/></g>`]];
+$('#tl').innerHTML=K.tedaviler.map(([a,b],j)=>`<li style="--z:${CZ[j][0]};--t:${CZ[j][1]}"><svg viewBox="0 0 200 200" aria-hidden="true">${CZ[j][2]}</svg><div><h3>${e(a)}</h3><p>${e(b)}</p></div></li>`).join('');
+$('#zl').innerHTML=K.ziyaret.map(([a,b],j)=>`<li><b aria-hidden="true">${j+1}</b><h3>${e(a)}</h3><p>${e(b)}</p></li>`).join('');
+$('#hl').innerHTML=K.hekimler.map(([a,b,c],j)=>`<div class="h"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M0 0h200v200H0Z" fill="${j%2?k:m}"/>${j%2?`<path d="M42 90a58 58 0 0 1 116 0v66H42Z" fill="${i}"/>`:`<path d="M58 78a42 42 0 0 1 84 0Z" fill="${i}"/>`}<path d="M20 200a80 60 0 0 1 160 0Z" fill="${w}"/><path d="M82 118h36v28l-18 20-18-20Z" fill="${j%2?'#d99a6c':'#e8b48a'}"/><path d="M66 78h68v26a34 34 0 0 1-68 0Z" fill="${j%2?'#e3a87c':'#f1c39c'}"/><path d="M82 146l18 20 18-20 12 54H70Z" fill="${y}"/></svg><div><h3>${e(a)}</h3><p>${e(b)}</p><p>${e(c)}</p></div></div>`).join('');
+$('#al').innerHTML=K.acil.map(([a,b])=>`<div><h3>${e(a)}</h3><p>${e(b)}</p></div>`).join('');
+}
+// açık / kapalı bilgisi (Türkiye saati)
+const G=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+const saat=()=>{const n=new Date(Date.now()+108e5),g=n.getUTCDay(),s=n.toISOString().slice(11,16),h=K.saat[g],on=h&&s>=h[0]&&s<h[1];
+ let m;if(on)m=`Şu an açık, kapanış ${h[1]}`;else if(h&&s<h[0])m=`Şu an kapalı, bugün açılış ${h[0]}`;
+ else{let i=1;while(i<7&&!K.saat[(g+i)%7])i++;const y=K.saat[(g+i)%7];m=y?`Şu an kapalı, ${i==1?'yarın':G[(g+i)%7].toLocaleLowerCase('tr')+' günü'} açılış ${y[0]}`:'Şu an kapalı'}
+ $('#acik').textContent=m;$('#acik').classList.toggle('on',!!on);
+ $('#sl').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==g?'b':''}"><span>${G[d]}</span><span>${K.saat[d]?K.saat[d].join(' – '):'Kapalı'}</span></li>`).join('')};
+saat();setInterval(saat,60000);
+
+/* ---- Dişler: [ad, üst(genişlik, derinlik, boy, çıkma yaşı), alt(aynısı), açıklama] ölçüler mm ---- */
+const D=[
+['orta kesici',[8.5,7,10.4,'7–8'],[5.4,5.8,8.8,'6–7'],'Yiyeceği ısırıp koparır. Konuşurken bazı seslerin çıkmasına da yardım eder.'],
+['yan kesici',[6.6,6.4,9.2,'8–9'],[5.8,6.2,9,'7–8'],'Orta kesiciyle birlikte koparma işini yapar.'],
+['köpek dişi',[7.6,8,10.2,'11–12'],[6.8,7.4,10,'9–10'],'Sert yiyecekleri tutup parçalar. Uzun ve güçlü bir kökü vardır.'],
+['birinci küçük azı',[7.1,9.2,8.2,'10–11'],[7,7.8,8.4,'10–12'],'Yiyeceği ezmeye başlar. Süt azısının yerine çıkar.'],
+['ikinci küçük azı',[6.9,9.2,7.6,'10–12'],[7.1,8.4,7.8,'11–12'],'Ezme ve öğütme arasında geçişi sağlar.'],
+['birinci büyük azı',[10.4,11.2,7.2,'6–7'],[11,10.4,7.2,'6–7'],'Çiğnemede en çok yükü taşıyan dişlerdendir. Süt dişi dökülmeden arkadan çıktığı için sık sık süt dişi sanılır.'],
+['ikinci büyük azı',[9.8,11,6.8,'12–13'],[10.4,10.2,6.8,'11–13'],'Öğütmeyi tamamlar. Arkada kaldığı için fırçalarken kolayca atlanır.'],
+['yirmi yaş dişi',[8.6,10,6.2,'17–21'],[9.6,9.4,6.4,'17–21'],'Herkeste çıkmaz. Yer bulamazsa gömülü kalabilir.']];
+// sıra: üst çene soldan sağa 0-15, alt çene 16-31 (0 = hastanın sağ üst yirmi yaş dişi)
+const coz=n=>{const c=n>15?1:0,k=n%16;return{c,y:k<8?-1:1,i:k<8?7-k:k-8}};
+let secili=13,ciz=()=>{},adet=32;
+const sec=n=>{secili=(n+adet)%adet;const{c,y,i}=coz(secili),d=D[i];
+ $('#ba').textContent=`${c?'Alt':'Üst'} ${y<0?'sağ':'sol'} ${d[0]}`;$('#by').textContent=d[1+c][3]+' yaşında çıkar';$('#bc').textContent=d[3];ciz(true)};
+$('#once').onclick=()=>sec(secili-1);$('#sonra').onclick=()=>sec(secili+1);sec(13);
+
+// çene yayı: dişleri elips üzerine dizer, [x, z, açı, yay parametresi]
+const yay=(A,B,c)=>{const P=[];let t=0,L=0,q=0;for(const d of D){const w=d[1+c][0],m=q+w/2;while(L<m&&t<1.8){t+=.001;L+=Math.hypot(A*Math.cos(t),B*Math.sin(t))*.001}P.push([A*Math.sin(t),B*Math.cos(t),Math.atan2(B*Math.sin(t),A*Math.cos(t)),t]);q+=w}return P};
+
+/* ---- 3D açılamazsa: iki boyutlu üst çene şeması ---- */
+const sema=()=>{if($('#cene').innerHTML)return;adet=16;$('#sahne').classList.add('iki');$('#ipucu').textContent='Üst çenedeki dişlere dokunun, ne işe yaradıklarını görün.';
+const sekil=(i,w,h)=>{const x=w/2,y=h/2;return i<2?`M${-x} ${-y*.5}Q${-x} ${-y} 0 ${-y}T${x} ${-y*.5}Q${x*.8} ${y} 0 ${y}T${-x} ${-y*.5}Z`:i==2?`M0 ${-y}Q${x} ${-y*.8} ${x} 0Q${x*.7} ${y} 0 ${y}Q${-x*.7} ${y} ${-x} 0Q${-x} ${-y*.8} 0 ${-y}Z`:`M0 ${-y*.92}C${x*.5} ${-y*1.12} ${x} ${-y} ${x} ${-y*.4}C${x*.92} 0 ${x} ${y*.2} ${x*.94} ${y*.5}C${x*.8} ${y*1.1} ${x*.4} ${y} 0 ${y*.94}C${-x*.4} ${y} ${-x*.8} ${y*1.1} ${-x*.94} ${y*.5}C${-x} ${y*.2} ${-x*.92} 0 ${-x} ${-y*.4}C${-x} ${-y} ${-x*.5} ${-y*1.12} 0 ${-y*.92}Z`};
+const oluk=(i,w,h)=>i<2?`M${-w*.25} ${h*.12}Q0 ${h*.28} ${w*.25} ${h*.12}`:i==2?`M0 ${-h*.18}V${h*.2}`:i<5?`M${-w*.26} 0Q0 ${h*.1} ${w*.26} 0`:`M${-w*.3} ${-h*.05}Q0 ${h*.12} ${w*.3} ${-h*.05}M0 ${-h*.28}V${h*.28}`;
+const P=yay(33.8,51.7,0),Z=6.15;
+let s=`<path d="M46 455C30 170 130 22 300 22S570 170 554 455Q500 480 446 455C450 250 400 150 300 150S150 250 154 455Q100 480 46 455Z" fill="#e5a8a1"/><path d="M154 455C150 250 200 150 300 150S450 250 446 455Q300 485 154 455Z" fill="#f6d9d4"/>`;
+for(let n=0;n<16;n++){const{y,i}=coz(n),[x,z,r]=P[i],w=D[i][1][0]*Z-2.5,h=D[i][1][1]*Z;s+=`<g class="t" data-n="${n}" transform="translate(${300+y*x*Z} ${385-z*Z}) rotate(${y*r*180/Math.PI})"><path class="g" transform="translate(0 5)" d="${sekil(i,w,h)}"/><path class="d" d="${sekil(i,w,h)}"/><path class="f" d="${oluk(i,w,h)}"/></g>`}
+$('#cene').innerHTML=s;$$('.t').forEach(g=>g.onclick=()=>sec(+g.dataset.n));
+ciz=()=>$$('.t').forEach(g=>g.classList.toggle('on',g.dataset.n==secili));sec(secili%16)};
+
+/* ---- 3D ağız modeli (three.js) ---- */
+const kur=T=>{
+const kutu=$('#sahne'),az=matchMedia('(prefers-reduced-motion:reduce)');
+const R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=T.NoToneMapping;R.toneMappingExposure=1;
+const tuval=R.domElement;tuval.setAttribute('role','img');tuval.setAttribute('aria-label','Üst ve alt çeneyi gösteren 3D ağız modeli. Dişler arasında aşağıdaki düğmelerle gezebilirsiniz.');kutu.prepend(tuval);
+const sahne=new T.Scene(),kam=new T.PerspectiveCamera(26,1,10,900);
+// yumuşak stüdyo ışığı
+{const o=new T.Scene(),p=(r,g,x,y,z,a,b)=>{const m=new T.Mesh(new T.PlaneGeometry(a,b),new T.MeshBasicMaterial({color:new T.Color(r,r,r*g),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);o.add(m)};
+o.background=new T.Color(.86,.85,.85);p(5,1,0,9,3,9,6);p(2.6,1.04,-9,3,5,4,9);p(1.6,.97,9,1,4,3,9);const g=new T.PMREMGenerator(R);sahne.environment=g.fromScene(o,.035).texture;sahne.environmentIntensity=.95;g.dispose()}
+const isik=new T.DirectionalLight('#fff',2.3);isik.position.set(-50,90,110);sahne.add(isik);
+const kok=new T.Group();sahne.add(kok);
+const ana=new T.Color(K.renk),mine=new T.Color('#ffffff');
+const rampa=new T.DataTexture(new Uint8Array([150,150,150,255,215,215,215,255,255,255,255,255]),3,1);rampa.minFilter=rampa.magFilter=T.NearestFilter;rampa.needsUpdate=true;sahne.add(new T.AmbientLight('#fff',.75));const et=(c,o={})=>new T.MeshToonMaterial({color:c,gradientMap:rampa,side:o.side||0});
+const orgu=(U,V,f,kapali)=>{const p=[],ix=[],W=kapali?U:U+1;for(let v=0;v<=V;v++)for(let u=0;u<W;u++)p.push(...f(u/U,v/V));
+ for(let v=0;v<V;v++)for(let u=0;u<U;u++){const a=v*W+u,b=v*W+(u+1)%W,c=a+W,d=b+W;ix.push(a,c,b,b,c,d)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();return g};
+const us=(a,n)=>1/Math.pow(Math.abs(Math.cos(a))**n+Math.abs(Math.sin(a))**n,1/n),yum=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},can=(x,s)=>Math.exp(-x*x/s/s);
+// tek diş: taç yukarı bakar, y=0 diş eti hizası
+const disG=(i,w,d,h)=>{const kok=4,H=h+kok;return orgu(44,34,(u,v)=>{
+ const f=(v-.5)*Math.PI,a=u*2*Math.PI,q=us(f,i<3?4.2:3.6),r=Math.cos(f)*q,yy=Math.sin(f)*q,t=(yy+1)/2,o=us(a,i<3?2.5:3.1);
+ let x=Math.cos(a)*o*r,z=Math.sin(a)*o*r,y=t*H-kok;
+ const ust=yum(.62,1,t);
+ if(i<3){const en=i==2?.74+.26*Math.sin(Math.min(1,t*1.25)*Math.PI/2)-.3*yum(.72,1,t):.7+.3*yum(.15,.85,t);
+  if(i==2)y-=ust*Math.abs(x)*h*.2;
+  return[x*en*w/2,y,(z*(1-.7*yum(.25,1,t))+.2*yum(.3,1,t)-.12*yum(.75,1,t))*d/2]}
+ const g=.8+.2*Math.sin(Math.min(1,t*1.15)*Math.PI*.62);
+ y-=ust*h*(.2*can(z+(i>4?.05*Math.sin(x*5):0),.24)+(i>4?.15*can(x,.2)+.05*can(x-.5,.14)*(z>0?1:0):0)+.1*(x*x+z*z)*.6);
+ return[x*g*w/2,y,z*g*d/2*(1-.1*yum(.7,1,t))]},true)};
+const disler=[],cene=c=>{
+ const A=c?31.6:33.8,B=c?49:51.7,P=yay(A,B,c),grup=new T.Group(),dz=-18,son=P[7][3]+.1;
+ // diş eti: yay boyunca süpürülen kesit
+ const dilim=[];{let q=0;D.forEach((d,i)=>dilim.push([P[i][3],d[1+c][1]]))}
+ const derin=t=>{t=Math.abs(t);for(let i=0;i<7;i++)if(t<dilim[i+1][0]){const k=Math.max(0,(t-dilim[i][0])/(dilim[i+1][0]-dilim[i][0]));return dilim[i][1]+(dilim[i+1][1]-dilim[i][1])*k}return dilim[7][1]};
+ // 1 = dişin ortası, 0 = iki diş arası
+ const orta=t=>{let m=0;for(const s of[-1,1])D.forEach((d,i)=>{const hiz=Math.hypot(A*Math.cos(P[i][3]),B*Math.sin(P[i][3])),k=(t-s*P[i][3])*hiz/(d[1+c][0]/2);if(Math.abs(k)<1)m=Math.max(m,Math.cos(k*Math.PI/2)**.8)});return m};
+ const etg=orgu(300,40,(u,v)=>{const t=(u*2-1)*son,uc=Math.sqrt(Math.max(0,1-Math.max(0,(Math.abs(u*2-1)-.955)/.045)**2)),o=orta(t),de=derin(t)/2+2.3+.55*o,f=v*2*Math.PI,q=us(f,2.6);
+  let n=Math.cos(f)*q*de*(.25+.75*uc),y=Math.sin(f)*q;const tep=2.3-2.1*o;y=y>0?y*(6.5+tep)*(.35+.65*uc)-6.5:y*4.5*(.4+.6*uc)-6.5;
+  const nl=Math.hypot(B*Math.sin(t),A*Math.cos(t));return[A*Math.sin(t)+n*B*Math.sin(t)/nl,y,B*Math.cos(t)+n*A*Math.cos(t)/nl+dz]});
+ grup.add(new T.Mesh(etg,et('#ff8d9b',{side:2})));
+ for(let k=0;k<16;k++){const n=c*16+k,{y,i}=coz(n),b=D[i][1+c],m=new T.Mesh(disG(i,b[0]*.985,b[1],b[2]),et(mine,{roughness:.26,clearcoat:.6,clearcoatRoughness:.22}));
+  m.position.set(y*P[i][0],0,P[i][1]+dz);m.rotation.y=y*P[i][2];m.userData.n=n;disler[n]=m;grup.add(m)}
+ // damak (üst) ve dil (alt)
+ if(!c)grup.add(new T.Mesh(orgu(40,40,(u,v)=>{const t=.05+(son-.05)*v,x=(A-3.5)*Math.sin(t),k=u*2-1,kub=(1-k*k)**.7*Math.min(1,v*2.2)**.8;return[k*x,-6-11*kub+.7*can(k,.05)*Math.min(1,v*3)+.45*Math.sin(v*46)*can(v-.27,.13)*(1-k*k),(B-3.5)*Math.cos(t)+dz]}),et('#ffa9b2',{side:2})));
+ else{const dil=new T.Mesh(orgu(48,36,(u,v)=>{const f=(v-.5)*Math.PI,a=u*2*Math.PI,r=Math.cos(f),x=Math.cos(a)*r,z=Math.sin(a)*r;return[x*21.5*(1-.16*yum(0,1,z)),Math.sin(f)*7-4.5-1.6*can(x,.16)*yum(0,.7,Math.sin(f))*(1-yum(.6,1,z))-3*z*z,z*24-3.5]},true),et('#d9264a',{roughness:.62,clearcoat:.2}));grup.add(dil,new T.Mesh(orgu(24,30,(u,v)=>{const t=.05+(son-.05)*v;return[(u*2-1)*(A-3)*Math.sin(t),-10.8,(B-3)*Math.cos(t)+dz]}),et('#e0607a',{side:2})))}
+ return grup};
+const ust=new T.Group(),alt=new T.Group(),u1=cene(0),a1=cene(1);
+// menteşe arkada: çeneler buradan açılır
+const M=-46,YK=7.4;u1.scale.y=-1;u1.position.set(0,YK,-M);a1.position.set(0,-YK+.6,-M-1.6);ust.position.z=alt.position.z=M;ust.add(u1);alt.add(a1);kok.add(ust,alt);{const A=[];kok.traverse(o=>o.isMesh&&A.push(o));for(const o of A){const g=o.geometry,p=g.attributes.position.clone(),n=g.attributes.normal,w=o.userData.n==null?.55:.42;if(o.userData.n==null&&o.material.side==2&&p.count<9000)continue;for(let i=0;i<p.count;i++)p.setXYZ(i,p.getX(i)+n.getX(i)*w,p.getY(i)+n.getY(i)*w,p.getZ(i)+n.getZ(i)*w);const b=new T.BufferGeometry();b.setAttribute('position',p);b.setIndex(g.index);const d=new T.Mesh(b,new T.MeshBasicMaterial({color:'#15120f',side:1}));d.raycast=()=>{};o.add(d)}}
+let don=.95,egim=.02,acik=0,hDon=-.42,hEgim=.2,hAcik=1,surer=false,gor=true,bekle=0,son0=0;
+if(az.matches){don=hDon;egim=hEgim;acik=1}
+const boy=()=>{const w=kutu.clientWidth,h=kutu.clientHeight;if(!w)return;R.setSize(w,h,false);kam.aspect=w/h;const u=Math.max(92/kam.aspect,78);kam.position.set(0,0,u/2/Math.tan(13*Math.PI/180)+30);kam.updateProjectionMatrix();iste()};
+const kare=()=>{bekle=0;const an=performance.now(),k=az.matches?1:1-Math.exp(-Math.min(50,an-son0||16)/190);son0=an;let f=0;const yak=(a,b)=>{const y=a+(b-a)*k;f+=Math.abs(b-y);return Math.abs(b-y)<.0005?b:y};
+ don=yak(don,hDon);egim=yak(egim,hEgim);acik=yak(acik,hAcik);kok.rotation.set(egim,don,0);ust.rotation.x=-.1*acik;alt.rotation.x=.27*acik;kok.position.y=5*acik;
+ for(const m of disler){const on=m.userData.n==secili,h=on?1:0,s=m.userData.s=yak(m.userData.s||0,h);m.material.color.copy(mine).lerp(ana,s);m.scale.setScalar(1+.07*s)}
+ R.render(sahne,kam);if(f>.002)iste();else son0=0};
+const iste=()=>{if(!bekle&&gor)bekle=requestAnimationFrame(kare)};
+adet=32;
+ciz=cevir=>{if(cevir===true){const{c,y,i}=coz(secili);hDon=-y*(.18+.09*i);hEgim=c?.42:-.28;if(!surer&&hAcik<1&&i>2){hAcik=1;etiket()}}iste()};
+const etiket=()=>$('#agiz').textContent=hAcik?'Ağzı kapat':'Ağzı aç';
+$('#agiz').onclick=()=>{hAcik=hAcik?0:1;if(!hAcik)hEgim=.05;etiket();iste()};
+// sürükle: döndür, dokun: diş seç
+const isin=new T.Raycaster(),bul=v=>{const r=tuval.getBoundingClientRect();isin.setFromCamera(new T.Vector2((v.clientX-r.left)/r.width*2-1,1-(v.clientY-r.top)/r.height*2),kam);const h=isin.intersectObjects(kok.children,true)[0];return h&&h.object.userData.n};
+let x0,y0,yol=0;
+tuval.onpointerdown=v=>{surer=true;x0=v.clientX;y0=v.clientY;yol=0;tuval.setPointerCapture(v.pointerId)};
+tuval.onpointermove=v=>{if(!surer){if(v.pointerType=='mouse')tuval.style.cursor=bul(v)!=null?'pointer':'';return}
+ const a=v.clientX-x0,b=v.clientY-y0;yol+=Math.hypot(a,b);x0=v.clientX;y0=v.clientY;if(yol<5)return;hDon=Math.max(-2.6,Math.min(2.6,hDon+a*.009));if(v.pointerType=='mouse')hEgim=Math.max(-.9,Math.min(1,hEgim+b*.007));iste()};
+tuval.onpointerup=v=>{if(yol<8){const n=bul(v);if(n!=null){const a=hDon,b=hEgim;sec(n);hDon=a;hEgim=b}}surer=false};
+tuval.onpointercancel=()=>surer=false;
+tuval.addEventListener('webglcontextlost',v=>{v.preventDefault();tuval.remove();kutu.classList.remove('ucd');sema()});
+new ResizeObserver(boy).observe(kutu);new IntersectionObserver(g=>{gor=g[0].isIntersecting;if(gor)iste()}).observe(kutu);
+boy();kutu.classList.add('ucd');tuval.classList.add('hazir')};
+import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js').then(kur).catch(h=>{console.warn('3D model açılamadı, iki boyutlu şema gösteriliyor.',h);$('#sahne canvas')?.remove();sema()});
+}
+</script></body></html>
