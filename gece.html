@@ -49,8 +49,8 @@ header{padding-inline:var(--y);background:#0b1d22}header b{font-family:Cormorant
 footer{border-top:1px solid #f4ecdf2e;padding:34px var(--y);font-size:14.5px;color:var(--sol)}footer .in{display:grid;gap:6px}footer b{color:var(--ink)}
 @media(max-width:860px){.hero .in{display:block;min-height:0}.hero{background:radial-gradient(circle at 50% 62%,#2f6a70 0,#17414a 30%,#0b1d22 66%)}.hero .l{padding:26px 0 0;gap:18px}.hero .cta{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:10px}.hero .btn{padding:10px 6px}.hero #sahne{position:relative;inset:auto;height:350px;margin-inline:-14px}.hero #agiz{top:4px;right:14px}.bilgi{width:100%}
 #tl{padding:0;min-height:0}#tl::after{display:none}#tl img{position:static;translate:0;width:100%;max-width:360px;margin:6px auto 14px;padding:16px;border-radius:999px 999px 6px 6px;background:radial-gradient(circle at 50% 42%,#4b8a8e,#1b4850 62%,#143940);filter:none}#zl,#acil .in,#ig{grid-template-columns:minmax(0,1fr)}#zl b{margin-bottom:12px}#acil .so{position:static}.h .r{padding:46px 40px 0}}
-</style></head><body>
-<div class="demo"><span>Örnek tasarım. Klinik adı, hekimler ve iletişim bilgileri temsilidir.</span><span>Tasarım seçenekleri: <a href="index.html">A Mozaik</a> <a href="yolculuk.html">B Yolculuk</a> <a href="gece.html" aria-current=page>C Gece</a></span></div><header><div class="in"><b data-k="ad"></b><nav aria-label="Bölümler"><a href="#tedaviler">Tedaviler</a><a href="#hekimler">Hekimler</a><a href="#acil">Acil durum</a><a href="#iletisim">İletişim</a></nav><a class="btn" data-tel>Ara</a></div></header>
+</style><script src="ortak.js" data-ad="C Gece" data-zemin="koyu" data-renk="#0b1d22"></script></head><body>
+<div class="demo"><span>Örnek tasarım. Klinik adı, hekimler ve iletişim bilgileri temsilidir.</span><span><span class="etk">Tasarım seçenekleri:</span> <a href="index.html">A Mozaik</a> <a href="yolculuk.html">B Yolculuk</a> <a href="gece.html" aria-current=page>C Gece</a> <a href="aksaray.html">D Aksaray</a></span></div><header><div class="in"><b data-k="ad"></b><nav aria-label="Bölümler"><a href="#tedaviler">Tedaviler</a><a href="#hekimler">Hekimler</a><a href="#acil">Acil durum</a><a href="#iletisim">İletişim</a></nav><a class="btn" data-tel>Ara</a></div></header>
 <main><section class="hero"><div class="in"><div class="l"><h1 data-k="slogan"></h1><p>Muayene, dolgu, kanal tedavisi, protez ve çocuk diş sağlığı için telefonla veya WhatsApp’tan randevu alabilirsiniz.</p><div class="cta"><a class="btn" data-tel><span data-k="telefon"></span></a><a class="btn alt" data-wa>WhatsApp’tan yaz</a></div><p class="acik" id="acik"></p></div>
 <div id="sahne"><span id="yuk">Ağız modeli yükleniyor…</span><button class="btn" id="agiz" type="button">Ağzı kapat</button><svg id="cene" viewBox="0 0 600 470" role="group" aria-label="Üst çene diş şeması"></svg></div><div class="bilgi"><h2 id="ba" aria-live="polite"></h2><div class="tus"><button type="button" id="once" aria-label="Önceki diş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="sonra" aria-label="Sonraki diş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div><p class="yas" id="by"></p><p class="ac" id="bc"></p><small id="ipucu" style="grid-column:1/-1">Bir dişe dokunun. Döndürmek için yana sürükleyin.</small></div></div></section>
 <section id="tedaviler"><div class="in"><h2>Tedaviler</h2><p class="giris">Hangi tedavinin gerektiğine muayeneden sonra hekiminiz sizinle birlikte karar verir.</p><div id="tl"></div></div></section>
@@ -92,6 +92,7 @@ const K={
    ['Diş ağrıyorsa','Dişin arasını diş ipiyle nazikçe temizleyin. Ağrıyan yere aspirin veya kolonya koymayın, diş etini yakar.'],
    ['Çekimden sonra kanıyorsa','Temiz bir gazlı bezi çekim yerine koyup 20 dakika sıkıca ısırın. Tükürmeyin, çalkalamayın. Kanama durmazsa bizi arayın.']]
 };
+Object.assign(K,window.GOSTERIM||{}); // örnek sürümde klinik adıyla gösterim
 /* ====== Buradan aşağısı sitenin çalışması için ====== */
 {
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -221,9 +222,4 @@ new ResizeObserver(boy).observe(kutu);new IntersectionObserver(g=>{gor=g[0].isIn
 boy();kutu.classList.add('ucd');tuval.classList.add('hazir')};
 import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js').then(kur).catch(h=>{console.warn('3D model açılamadı, iki boyutlu şema gösteriliyor.',h);$('#sahne canvas')?.remove();sema()});
 }
-</script><script>
-/* Gizli giriş: sayfanın en altındaki klinik adına 3 saniye içinde 5 kez dokununca ekstra tasarımlar açılır.
-   Müşteri kopyasında bu bölümü ve ekstra klasörünü sil. */
-{const b=document.querySelector('footer b');let z=[];b.style.cssText='justify-self:start;user-select:none;-webkit-user-select:none;touch-action:manipulation;padding:10px 20px 10px 0;cursor:default';
-b.onclick=()=>{const n=Date.now();z=z.filter(x=>n-x<3000);z.push(n);if(z.length>4){z=[];location.href='ekstra/index.html'}}}
 </script></body></html>
